@@ -1,3 +1,8 @@
+
+# Comandos para rodar o aplicativo RFID Desk Reader Manager
+cd C:\Users\CESS UFF\Projetos_CESS\Write_reader_Tupiniquim\Writer_and_Reader_Tupiniquim
+..\.venv\Scripts\python.exe main.py
+
 # RFID Desk Reader Manager
 
 Aplicacao desktop em Python/PySide6 para leitura, gravacao, configuracao e exportacao de dados de um leitor RFID USB de mesa M-ID10S.
